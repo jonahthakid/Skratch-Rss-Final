@@ -9,8 +9,22 @@
   <link>https://skratch.golf</link>
   <description>Combined video feed from Skratch Golf YouTube channels</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 05 Dec 2026 09:39:11 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 18:34:13 +0000</lastBuildDate>
   <generator>Skratch YouTube RSS Aggregator</generator>
+  <item>
+    <title>A golf trip to @pinehurstresort is unmatched. 👌</title>
+    <link>https://www.youtube.com/shorts/vlkcqH7U8vA</link>
+    <guid isPermaLink="true">https://www.youtube.com/shorts/vlkcqH7U8vA</guid>
+    <pubDate>Sat, 05 Dec 2026 17:18:30 +0000</pubDate>
+    <dc:creator>Skratch</dc:creator>
+    <description>&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/vlkcqH7U8vA"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
+    <media:thumbnail url="https://img.youtube.com/vi/vlkcqH7U8vA/hqdefault.jpg"/>
+    <media:content url="https://www.youtube.com/embed/vlkcqH7U8vA" type="text/html" medium="video"/>
+    <yt:videoId>vlkcqH7U8vA</yt:videoId>
+    <yt:channelId>UCwtGQ3sgidNlQGbIUBPP3xw</yt:channelId>
+    <category>Skratch</category>
+    <category>video</category>
+  </item>
   <item>
     <title>Golf is anything but boring</title>
     <link>https://www.youtube.com/shorts/N5mPmDLBawU</link>
@@ -418,20 +432,6 @@ Subscribe to &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/wUcRW
     <media:thumbnail url="https://img.youtube.com/vi/KeoQ2KSEJG8/hqdefault.jpg"/>
     <media:content url="https://www.youtube.com/embed/KeoQ2KSEJG8" type="text/html" medium="video"/>
     <yt:videoId>KeoQ2KSEJG8</yt:videoId>
-    <yt:channelId>UCwtGQ3sgidNlQGbIUBPP3xw</yt:channelId>
-    <category>Skratch</category>
-    <category>video</category>
-  </item>
-  <item>
-    <title>It’s a team game no matter who’s on the bag</title>
-    <link>https://www.youtube.com/shorts/uo8kMawFzJo</link>
-    <guid isPermaLink="true">https://www.youtube.com/shorts/uo8kMawFzJo</guid>
-    <pubDate>Fri, 27 Nov 2026 16:45:30 +0000</pubDate>
-    <dc:creator>Skratch</dc:creator>
-    <description>&lt;p&gt;The guys were loose on the Ares Management range prior to the Skins Game, only on Prime.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/uo8kMawFzJo"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
-    <media:thumbnail url="https://img.youtube.com/vi/uo8kMawFzJo/hqdefault.jpg"/>
-    <media:content url="https://www.youtube.com/embed/uo8kMawFzJo" type="text/html" medium="video"/>
-    <yt:videoId>uo8kMawFzJo</yt:videoId>
     <yt:channelId>UCwtGQ3sgidNlQGbIUBPP3xw</yt:channelId>
     <category>Skratch</category>
     <category>video</category>
