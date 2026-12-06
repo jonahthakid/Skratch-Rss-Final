@@ -9,8 +9,26 @@
   <link>https://skratch.golf</link>
   <description>Combined video feed from Skratch Golf YouTube channels</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 05 Dec 2026 18:34:13 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 00:43:09 +0000</lastBuildDate>
   <generator>Skratch YouTube RSS Aggregator</generator>
+  <item>
+    <title>The Scottie Shuffle™ is better than ever</title>
+    <link>https://www.youtube.com/shorts/XV-y6UD-jgA</link>
+    <guid isPermaLink="true">https://www.youtube.com/shorts/XV-y6UD-jgA</guid>
+    <pubDate>Sat, 05 Dec 2026 19:41:49 +0000</pubDate>
+    <dc:creator>Skratch</dc:creator>
+    <description>&lt;p&gt;Follow us on socials!
+Instagram: https://www.instagram.com/skratch
+TikTok: https://www.tiktok.com/@skratch
+X: https://www.twitter.com/Skratch
+Facebook: https://www.facebook.com/skratch&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/XV-y6UD-jgA"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
+    <media:thumbnail url="https://img.youtube.com/vi/XV-y6UD-jgA/hqdefault.jpg"/>
+    <media:content url="https://www.youtube.com/embed/XV-y6UD-jgA" type="text/html" medium="video"/>
+    <yt:videoId>XV-y6UD-jgA</yt:videoId>
+    <yt:channelId>UCwtGQ3sgidNlQGbIUBPP3xw</yt:channelId>
+    <category>Skratch</category>
+    <category>video</category>
+  </item>
   <item>
     <title>A golf trip to @pinehurstresort is unmatched. 👌</title>
     <link>https://www.youtube.com/shorts/vlkcqH7U8vA</link>
@@ -420,20 +438,6 @@ Subscribe to &lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/wUcRW
     <yt:videoId>ZrLbJuQSSOs</yt:videoId>
     <yt:channelId>UCQvs9V1djea1wFurLJPlqMg</yt:channelId>
     <category>Dan On Golf Show</category>
-    <category>video</category>
-  </item>
-  <item>
-    <title>Brooks wasn’t about to let Colt slide after what happened to his team Thursday night 😂</title>
-    <link>https://www.youtube.com/shorts/KeoQ2KSEJG8</link>
-    <guid isPermaLink="true">https://www.youtube.com/shorts/KeoQ2KSEJG8</guid>
-    <pubDate>Sat, 28 Nov 2026 20:39:25 +0000</pubDate>
-    <dc:creator>Skratch</dc:creator>
-    <description>&lt;p&gt;Our favorite @farmersinsurance Clear Call moments from the 2026 Skims Game.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/KeoQ2KSEJG8"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
-    <media:thumbnail url="https://img.youtube.com/vi/KeoQ2KSEJG8/hqdefault.jpg"/>
-    <media:content url="https://www.youtube.com/embed/KeoQ2KSEJG8" type="text/html" medium="video"/>
-    <yt:videoId>KeoQ2KSEJG8</yt:videoId>
-    <yt:channelId>UCwtGQ3sgidNlQGbIUBPP3xw</yt:channelId>
-    <category>Skratch</category>
     <category>video</category>
   </item>
   <item>
