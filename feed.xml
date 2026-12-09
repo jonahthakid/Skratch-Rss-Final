@@ -9,8 +9,22 @@
   <link>https://skratch.golf</link>
   <description>Combined video feed from Skratch Golf YouTube channels</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 09 Dec 2026 03:58:28 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 17:42:48 +0000</lastBuildDate>
   <generator>Skratch YouTube RSS Aggregator</generator>
+  <item>
+    <title>&quot;That for a long time growing up was a reason that I played golf.&quot;</title>
+    <link>https://www.youtube.com/shorts/S8JfQiDT-_4</link>
+    <guid isPermaLink="true">https://www.youtube.com/shorts/S8JfQiDT-_4</guid>
+    <pubDate>Wed, 09 Dec 2026 16:06:28 +0000</pubDate>
+    <dc:creator>Dan on Golf</dc:creator>
+    <description>&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/S8JfQiDT-_4"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
+    <media:thumbnail url="https://img.youtube.com/vi/S8JfQiDT-_4/hqdefault.jpg"/>
+    <media:content url="https://www.youtube.com/embed/S8JfQiDT-_4" type="text/html" medium="video"/>
+    <yt:videoId>S8JfQiDT-_4</yt:videoId>
+    <yt:channelId>UCQvs9V1djea1wFurLJPlqMg</yt:channelId>
+    <category>Dan On Golf Show</category>
+    <category>video</category>
+  </item>
   <item>
     <title>Tiger&#x27;s rusty but hopeful week at Hero #TigerTuesdays</title>
     <link>https://www.youtube.com/shorts/NAqG_OTV7Ok</link>
@@ -494,20 +508,6 @@ Facebook: https://www.facebook.com/skratch&lt;/p&gt;&lt;p&gt;&lt;a href="https:/
     <media:thumbnail url="https://img.youtube.com/vi/ZEvpcrC99SI/hqdefault.jpg"/>
     <media:content url="https://www.youtube.com/embed/ZEvpcrC99SI" type="text/html" medium="video"/>
     <yt:videoId>ZEvpcrC99SI</yt:videoId>
-    <yt:channelId>UCQvs9V1djea1wFurLJPlqMg</yt:channelId>
-    <category>Dan On Golf Show</category>
-    <category>video</category>
-  </item>
-  <item>
-    <title>What Can We Expect From Tiger Woods This Week?</title>
-    <link>https://www.youtube.com/watch?v=ZrLbJuQSSOs</link>
-    <guid isPermaLink="true">https://www.youtube.com/watch?v=ZrLbJuQSSOs</guid>
-    <pubDate>Mon, 30 Nov 2026 14:00:01 +0000</pubDate>
-    <dc:creator>Dan on Golf</dc:creator>
-    <description>&lt;p&gt;Dan discusses Tiger Woods&#x27; upcoming return to professional golf at the Hero World Challenge. How have his past returns gone? Where will he finish this week? Also, a behind-the-scenes story about Fat Perez&#x27;s appearance at the Skins Game.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=ZrLbJuQSSOs"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
-    <media:thumbnail url="https://img.youtube.com/vi/ZrLbJuQSSOs/hqdefault.jpg"/>
-    <media:content url="https://www.youtube.com/embed/ZrLbJuQSSOs" type="text/html" medium="video"/>
-    <yt:videoId>ZrLbJuQSSOs</yt:videoId>
     <yt:channelId>UCQvs9V1djea1wFurLJPlqMg</yt:channelId>
     <category>Dan On Golf Show</category>
     <category>video</category>
