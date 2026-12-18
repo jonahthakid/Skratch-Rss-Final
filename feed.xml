@@ -1,3 +1,4 @@
+<!-- Warning: Error fetching Dan On Golf Show: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCQvs9V1djea1wFurLJPlqMg -->
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
   xmlns:atom="http://www.w3.org/2005/Atom"
@@ -9,36 +10,8 @@
   <link>https://skratch.golf</link>
   <description>Combined video feed from Skratch Golf YouTube channels</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 18 Dec 2026 01:53:39 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 07:39:07 +0000</lastBuildDate>
   <generator>Skratch YouTube RSS Aggregator</generator>
-  <item>
-    <title>This Congressional Bill Would DECIMATE College Golf</title>
-    <link>https://www.youtube.com/watch?v=o30C39PffLs</link>
-    <guid isPermaLink="true">https://www.youtube.com/watch?v=o30C39PffLs</guid>
-    <pubDate>Thu, 17 Dec 2026 17:00:27 +0000</pubDate>
-    <dc:creator>Dan on Golf</dc:creator>
-    <description>&lt;p&gt;Dan dives into what affect a new bill in Congress would have on college sports–and specifically college golf.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=o30C39PffLs"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
-    <media:thumbnail url="https://img.youtube.com/vi/o30C39PffLs/hqdefault.jpg"/>
-    <media:content url="https://www.youtube.com/embed/o30C39PffLs" type="text/html" medium="video"/>
-    <yt:videoId>o30C39PffLs</yt:videoId>
-    <yt:channelId>UCQvs9V1djea1wFurLJPlqMg</yt:channelId>
-    <category>Dan On Golf Show</category>
-    <category>video</category>
-  </item>
-  <item>
-    <title>College golf is stronger than its ever been. This would be a fix to a non-existent problem.</title>
-    <link>https://www.youtube.com/shorts/tqLM5vw7_dE</link>
-    <guid isPermaLink="true">https://www.youtube.com/shorts/tqLM5vw7_dE</guid>
-    <pubDate>Thu, 17 Dec 2026 16:56:17 +0000</pubDate>
-    <dc:creator>Dan on Golf</dc:creator>
-    <description>&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/tqLM5vw7_dE"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
-    <media:thumbnail url="https://img.youtube.com/vi/tqLM5vw7_dE/hqdefault.jpg"/>
-    <media:content url="https://www.youtube.com/embed/tqLM5vw7_dE" type="text/html" medium="video"/>
-    <yt:videoId>tqLM5vw7_dE</yt:videoId>
-    <yt:channelId>UCQvs9V1djea1wFurLJPlqMg</yt:channelId>
-    <category>Dan On Golf Show</category>
-    <category>video</category>
-  </item>
   <item>
     <title>Dan Hicks was one of a kind</title>
     <link>https://www.youtube.com/shorts/GFhD5qX3-OY</link>
@@ -100,76 +73,6 @@ Facebook: https://www.facebook.com/skratch&lt;/p&gt;&lt;p&gt;&lt;a href="https:/
     <category>video</category>
   </item>
   <item>
-    <title>LeBron James Could CHANGE GOLF Forever</title>
-    <link>https://www.youtube.com/watch?v=BYaV1UYl1PY</link>
-    <guid isPermaLink="true">https://www.youtube.com/watch?v=BYaV1UYl1PY</guid>
-    <pubDate>Wed, 16 Dec 2026 17:00:26 +0000</pubDate>
-    <dc:creator>Dan on Golf</dc:creator>
-    <description>&lt;p&gt;Dan dives into why LeBron James&#x27; new passion for golf is huge for the golf ecosystem.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=BYaV1UYl1PY"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
-    <media:thumbnail url="https://img.youtube.com/vi/BYaV1UYl1PY/hqdefault.jpg"/>
-    <media:content url="https://www.youtube.com/embed/BYaV1UYl1PY" type="text/html" medium="video"/>
-    <yt:videoId>BYaV1UYl1PY</yt:videoId>
-    <yt:channelId>UCQvs9V1djea1wFurLJPlqMg</yt:channelId>
-    <category>Dan On Golf Show</category>
-    <category>video</category>
-  </item>
-  <item>
-    <title>&quot;You&#x27;re watching him fall in love in real time with this sport.&quot;</title>
-    <link>https://www.youtube.com/shorts/acfDEeCWG8s</link>
-    <guid isPermaLink="true">https://www.youtube.com/shorts/acfDEeCWG8s</guid>
-    <pubDate>Wed, 16 Dec 2026 17:00:20 +0000</pubDate>
-    <dc:creator>Dan on Golf</dc:creator>
-    <description>&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/acfDEeCWG8s"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
-    <media:thumbnail url="https://img.youtube.com/vi/acfDEeCWG8s/hqdefault.jpg"/>
-    <media:content url="https://www.youtube.com/embed/acfDEeCWG8s" type="text/html" medium="video"/>
-    <yt:videoId>acfDEeCWG8s</yt:videoId>
-    <yt:channelId>UCQvs9V1djea1wFurLJPlqMg</yt:channelId>
-    <category>Dan On Golf Show</category>
-    <category>video</category>
-  </item>
-  <item>
-    <title>Looks like he indeed is closing in on breaking a Tiger Woods record…</title>
-    <link>https://www.youtube.com/shorts/1kMsZafoqk0</link>
-    <guid isPermaLink="true">https://www.youtube.com/shorts/1kMsZafoqk0</guid>
-    <pubDate>Wed, 16 Dec 2026 14:00:11 +0000</pubDate>
-    <dc:creator>Dan on Golf</dc:creator>
-    <description>&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/1kMsZafoqk0"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
-    <media:thumbnail url="https://img.youtube.com/vi/1kMsZafoqk0/hqdefault.jpg"/>
-    <media:content url="https://www.youtube.com/embed/1kMsZafoqk0" type="text/html" medium="video"/>
-    <yt:videoId>1kMsZafoqk0</yt:videoId>
-    <yt:channelId>UCQvs9V1djea1wFurLJPlqMg</yt:channelId>
-    <category>Dan On Golf Show</category>
-    <category>video</category>
-  </item>
-  <item>
-    <title>Do better. @manorsgolf</title>
-    <link>https://www.youtube.com/shorts/lf3XlEDEDPk</link>
-    <guid isPermaLink="true">https://www.youtube.com/shorts/lf3XlEDEDPk</guid>
-    <pubDate>Tue, 15 Dec 2026 20:28:09 +0000</pubDate>
-    <dc:creator>Dan on Golf</dc:creator>
-    <description>&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/lf3XlEDEDPk"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
-    <media:thumbnail url="https://img.youtube.com/vi/lf3XlEDEDPk/hqdefault.jpg"/>
-    <media:content url="https://www.youtube.com/embed/lf3XlEDEDPk" type="text/html" medium="video"/>
-    <yt:videoId>lf3XlEDEDPk</yt:videoId>
-    <yt:channelId>UCQvs9V1djea1wFurLJPlqMg</yt:channelId>
-    <category>Dan On Golf Show</category>
-    <category>video</category>
-  </item>
-  <item>
-    <title>A little skins game to get the juices flowing. But first, @chipotle. 🌯</title>
-    <link>https://www.youtube.com/shorts/Yn5eNl3fQ_k</link>
-    <guid isPermaLink="true">https://www.youtube.com/shorts/Yn5eNl3fQ_k</guid>
-    <pubDate>Tue, 15 Dec 2026 16:09:56 +0000</pubDate>
-    <dc:creator>Dan on Golf</dc:creator>
-    <description>&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/Yn5eNl3fQ_k"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
-    <media:thumbnail url="https://img.youtube.com/vi/Yn5eNl3fQ_k/hqdefault.jpg"/>
-    <media:content url="https://www.youtube.com/embed/Yn5eNl3fQ_k" type="text/html" medium="video"/>
-    <yt:videoId>Yn5eNl3fQ_k</yt:videoId>
-    <yt:channelId>UCQvs9V1djea1wFurLJPlqMg</yt:channelId>
-    <category>Dan On Golf Show</category>
-    <category>video</category>
-  </item>
-  <item>
     <title>We&#x27;ll miss seeing Team Woods at the PNC Championship this week</title>
     <link>https://www.youtube.com/shorts/VMGEnjpPwHY</link>
     <guid isPermaLink="true">https://www.youtube.com/shorts/VMGEnjpPwHY</guid>
@@ -185,34 +88,6 @@ Facebook: https://www.facebook.com/skratch&lt;/p&gt;&lt;p&gt;&lt;a href="https:/
     <yt:videoId>VMGEnjpPwHY</yt:videoId>
     <yt:channelId>UCwtGQ3sgidNlQGbIUBPP3xw</yt:channelId>
     <category>Skratch</category>
-    <category>video</category>
-  </item>
-  <item>
-    <title>Coffee Golf going to hit extremely hard next year.</title>
-    <link>https://www.youtube.com/shorts/3FTvtN_Csxk</link>
-    <guid isPermaLink="true">https://www.youtube.com/shorts/3FTvtN_Csxk</guid>
-    <pubDate>Mon, 14 Dec 2026 17:00:39 +0000</pubDate>
-    <dc:creator>Dan on Golf</dc:creator>
-    <description>&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/3FTvtN_Csxk"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
-    <media:thumbnail url="https://img.youtube.com/vi/3FTvtN_Csxk/hqdefault.jpg"/>
-    <media:content url="https://www.youtube.com/embed/3FTvtN_Csxk" type="text/html" medium="video"/>
-    <yt:videoId>3FTvtN_Csxk</yt:videoId>
-    <yt:channelId>UCQvs9V1djea1wFurLJPlqMg</yt:channelId>
-    <category>Dan On Golf Show</category>
-    <category>video</category>
-  </item>
-  <item>
-    <title>Is The DP World Tour As Strong as The PGA Tour?</title>
-    <link>https://www.youtube.com/watch?v=JSi7KttUt5U</link>
-    <guid isPermaLink="true">https://www.youtube.com/watch?v=JSi7KttUt5U</guid>
-    <pubDate>Mon, 14 Dec 2026 17:00:26 +0000</pubDate>
-    <dc:creator>Dan on Golf</dc:creator>
-    <description>&lt;p&gt;Dan dives into the talent that is competing on the DP World Tour this year—Jon Rahm, Bryson DeChambeau &amp; more.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=JSi7KttUt5U"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
-    <media:thumbnail url="https://img.youtube.com/vi/JSi7KttUt5U/hqdefault.jpg"/>
-    <media:content url="https://www.youtube.com/embed/JSi7KttUt5U" type="text/html" medium="video"/>
-    <yt:videoId>JSi7KttUt5U</yt:videoId>
-    <yt:channelId>UCQvs9V1djea1wFurLJPlqMg</yt:channelId>
-    <category>Dan On Golf Show</category>
     <category>video</category>
   </item>
   <item>
@@ -254,20 +129,6 @@ Facebook: https://www.facebook.com/skratch&lt;/p&gt;&lt;p&gt;&lt;a href="https:/
     <category>video</category>
   </item>
   <item>
-    <title>That’s TWO-time club champ Dan Rapaport. Nothing gets him dialed in quite like @TechnicsOfficial.</title>
-    <link>https://www.youtube.com/shorts/lAOfUwth7LM</link>
-    <guid isPermaLink="true">https://www.youtube.com/shorts/lAOfUwth7LM</guid>
-    <pubDate>Fri, 11 Dec 2026 21:55:55 +0000</pubDate>
-    <dc:creator>Dan on Golf</dc:creator>
-    <description>&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/lAOfUwth7LM"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
-    <media:thumbnail url="https://img.youtube.com/vi/lAOfUwth7LM/hqdefault.jpg"/>
-    <media:content url="https://www.youtube.com/embed/lAOfUwth7LM" type="text/html" medium="video"/>
-    <yt:videoId>lAOfUwth7LM</yt:videoId>
-    <yt:channelId>UCQvs9V1djea1wFurLJPlqMg</yt:channelId>
-    <category>Dan On Golf Show</category>
-    <category>video</category>
-  </item>
-  <item>
     <title>John Daly vs. Niagara Falls. 2005.</title>
     <link>https://www.youtube.com/shorts/ZCd3stX0KN0</link>
     <guid isPermaLink="true">https://www.youtube.com/shorts/ZCd3stX0KN0</guid>
@@ -306,20 +167,6 @@ Facebook: https://www.facebook.com/skratch&lt;/p&gt;&lt;p&gt;&lt;a href="https:/
     <category>video</category>
   </item>
   <item>
-    <title>&quot;That for a long time growing up was a reason that I played golf.&quot;</title>
-    <link>https://www.youtube.com/shorts/S8JfQiDT-_4</link>
-    <guid isPermaLink="true">https://www.youtube.com/shorts/S8JfQiDT-_4</guid>
-    <pubDate>Wed, 09 Dec 2026 16:06:28 +0000</pubDate>
-    <dc:creator>Dan on Golf</dc:creator>
-    <description>&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/S8JfQiDT-_4"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
-    <media:thumbnail url="https://img.youtube.com/vi/S8JfQiDT-_4/hqdefault.jpg"/>
-    <media:content url="https://www.youtube.com/embed/S8JfQiDT-_4" type="text/html" medium="video"/>
-    <yt:videoId>S8JfQiDT-_4</yt:videoId>
-    <yt:channelId>UCQvs9V1djea1wFurLJPlqMg</yt:channelId>
-    <category>Dan On Golf Show</category>
-    <category>video</category>
-  </item>
-  <item>
     <title>Tiger&#x27;s rusty but hopeful week at Hero #TigerTuesdays</title>
     <link>https://www.youtube.com/shorts/NAqG_OTV7Ok</link>
     <guid isPermaLink="true">https://www.youtube.com/shorts/NAqG_OTV7Ok</guid>
@@ -337,62 +184,6 @@ Facebook: https://www.facebook.com/skratch&lt;/p&gt;&lt;p&gt;&lt;a href="https:/
     <yt:videoId>NAqG_OTV7Ok</yt:videoId>
     <yt:channelId>UCwtGQ3sgidNlQGbIUBPP3xw</yt:channelId>
     <category>Skratch</category>
-    <category>video</category>
-  </item>
-  <item>
-    <title>&quot;There&#x27;s really not a whole lot that gets me too concerned, because I&#x27;ve already won.&quot;</title>
-    <link>https://www.youtube.com/shorts/sGJfCkAzLQw</link>
-    <guid isPermaLink="true">https://www.youtube.com/shorts/sGJfCkAzLQw</guid>
-    <pubDate>Tue, 08 Dec 2026 15:30:25 +0000</pubDate>
-    <dc:creator>Dan on Golf</dc:creator>
-    <description>&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/sGJfCkAzLQw"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
-    <media:thumbnail url="https://img.youtube.com/vi/sGJfCkAzLQw/hqdefault.jpg"/>
-    <media:content url="https://www.youtube.com/embed/sGJfCkAzLQw" type="text/html" medium="video"/>
-    <yt:videoId>sGJfCkAzLQw</yt:videoId>
-    <yt:channelId>UCQvs9V1djea1wFurLJPlqMg</yt:channelId>
-    <category>Dan On Golf Show</category>
-    <category>video</category>
-  </item>
-  <item>
-    <title>Internet Invitational Champ Fat Perez Unfiltered</title>
-    <link>https://www.youtube.com/watch?v=fZAl-xzg9M4</link>
-    <guid isPermaLink="true">https://www.youtube.com/watch?v=fZAl-xzg9M4</guid>
-    <pubDate>Tue, 08 Dec 2026 15:30:17 +0000</pubDate>
-    <dc:creator>Dan on Golf</dc:creator>
-    <description>&lt;p&gt;Fat Perez joins Dan to discuss the YouTube golf landscape, his clutch moments in the Creator Classic &amp; Skins Game, fame &amp; much more.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=fZAl-xzg9M4"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
-    <media:thumbnail url="https://img.youtube.com/vi/fZAl-xzg9M4/hqdefault.jpg"/>
-    <media:content url="https://www.youtube.com/embed/fZAl-xzg9M4" type="text/html" medium="video"/>
-    <yt:videoId>fZAl-xzg9M4</yt:videoId>
-    <yt:channelId>UCQvs9V1djea1wFurLJPlqMg</yt:channelId>
-    <category>Dan On Golf Show</category>
-    <category>video</category>
-  </item>
-  <item>
-    <title>Scottie Scheffler put on a Sunday show once again.</title>
-    <link>https://www.youtube.com/shorts/0gqJ6sSfnxw</link>
-    <guid isPermaLink="true">https://www.youtube.com/shorts/0gqJ6sSfnxw</guid>
-    <pubDate>Mon, 07 Dec 2026 13:00:10 +0000</pubDate>
-    <dc:creator>Dan on Golf</dc:creator>
-    <description>&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/0gqJ6sSfnxw"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
-    <media:thumbnail url="https://img.youtube.com/vi/0gqJ6sSfnxw/hqdefault.jpg"/>
-    <media:content url="https://www.youtube.com/embed/0gqJ6sSfnxw" type="text/html" medium="video"/>
-    <yt:videoId>0gqJ6sSfnxw</yt:videoId>
-    <yt:channelId>UCQvs9V1djea1wFurLJPlqMg</yt:channelId>
-    <category>Dan On Golf Show</category>
-    <category>video</category>
-  </item>
-  <item>
-    <title>FULL REACTIONS: Tiger&#x27;s Return, Scottie&#x27;s Win At Hero &amp; More</title>
-    <link>https://www.youtube.com/watch?v=V7EOSe-DRK0</link>
-    <guid isPermaLink="true">https://www.youtube.com/watch?v=V7EOSe-DRK0</guid>
-    <pubDate>Mon, 07 Dec 2026 12:30:22 +0000</pubDate>
-    <dc:creator>Dan on Golf</dc:creator>
-    <description>&lt;p&gt;Dan discusses Tiger Woods&#x27; return to pro golf &amp; Scottie Scheffler&#x27;s win at the Hero World Challenge &amp; much more.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=V7EOSe-DRK0"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
-    <media:thumbnail url="https://img.youtube.com/vi/V7EOSe-DRK0/hqdefault.jpg"/>
-    <media:content url="https://www.youtube.com/embed/V7EOSe-DRK0" type="text/html" medium="video"/>
-    <yt:videoId>V7EOSe-DRK0</yt:videoId>
-    <yt:channelId>UCQvs9V1djea1wFurLJPlqMg</yt:channelId>
-    <category>Dan On Golf Show</category>
     <category>video</category>
   </item>
   <item>
