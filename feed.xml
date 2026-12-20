@@ -9,8 +9,22 @@
   <link>https://skratch.golf</link>
   <description>Combined video feed from Skratch Golf YouTube channels</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 20 Dec 2026 19:30:14 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 22:42:13 +0000</lastBuildDate>
   <generator>Skratch YouTube RSS Aggregator</generator>
+  <item>
+    <title>Jon Rahm LEAVES LIV Golf! LIVE Reaction</title>
+    <link>https://www.youtube.com/watch?v=-kOkRDO6iYk</link>
+    <guid isPermaLink="true">https://www.youtube.com/watch?v=-kOkRDO6iYk</guid>
+    <pubDate>Sun, 20 Dec 2026 21:46:40 +0000</pubDate>
+    <dc:creator>Dan on Golf</dc:creator>
+    <description>&lt;p&gt;Dan Rapaport reacts to the news of Jon Rahm leaving LIV Golf—what does this mean for his future? The future of the PGA Tour? The future of LIV Golf?&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=-kOkRDO6iYk"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
+    <media:thumbnail url="https://img.youtube.com/vi/-kOkRDO6iYk/hqdefault.jpg"/>
+    <media:content url="https://www.youtube.com/embed/-kOkRDO6iYk" type="text/html" medium="video"/>
+    <yt:videoId>-kOkRDO6iYk</yt:videoId>
+    <yt:channelId>UCQvs9V1djea1wFurLJPlqMg</yt:channelId>
+    <category>Dan On Golf Show</category>
+    <category>video</category>
+  </item>
   <item>
     <title>Leave it to John Daly to make Brooks Koepka’s dad almost miss his final round at Bethpage Black 😂</title>
     <link>https://www.youtube.com/shorts/4bK2Jn0dwqU</link>
@@ -439,20 +453,6 @@ Facebook: https://www.facebook.com/skratch&lt;/p&gt;&lt;p&gt;&lt;a href="https:/
     <media:thumbnail url="https://img.youtube.com/vi/0gqJ6sSfnxw/hqdefault.jpg"/>
     <media:content url="https://www.youtube.com/embed/0gqJ6sSfnxw" type="text/html" medium="video"/>
     <yt:videoId>0gqJ6sSfnxw</yt:videoId>
-    <yt:channelId>UCQvs9V1djea1wFurLJPlqMg</yt:channelId>
-    <category>Dan On Golf Show</category>
-    <category>video</category>
-  </item>
-  <item>
-    <title>FULL REACTIONS: Tiger&#x27;s Return, Scottie&#x27;s Win At Hero &amp; More</title>
-    <link>https://www.youtube.com/watch?v=V7EOSe-DRK0</link>
-    <guid isPermaLink="true">https://www.youtube.com/watch?v=V7EOSe-DRK0</guid>
-    <pubDate>Mon, 07 Dec 2026 12:30:22 +0000</pubDate>
-    <dc:creator>Dan on Golf</dc:creator>
-    <description>&lt;p&gt;Dan discusses Tiger Woods&#x27; return to pro golf &amp; Scottie Scheffler&#x27;s win at the Hero World Challenge &amp; much more.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=V7EOSe-DRK0"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
-    <media:thumbnail url="https://img.youtube.com/vi/V7EOSe-DRK0/hqdefault.jpg"/>
-    <media:content url="https://www.youtube.com/embed/V7EOSe-DRK0" type="text/html" medium="video"/>
-    <yt:videoId>V7EOSe-DRK0</yt:videoId>
     <yt:channelId>UCQvs9V1djea1wFurLJPlqMg</yt:channelId>
     <category>Dan On Golf Show</category>
     <category>video</category>
