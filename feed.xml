@@ -9,20 +9,38 @@
   <link>https://skratch.golf</link>
   <description>Combined video feed from Skratch Golf YouTube channels</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 21 Dec 2026 18:02:56 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 00:54:52 +0000</lastBuildDate>
   <generator>Skratch YouTube RSS Aggregator</generator>
   <item>
-    <title>Jon Rahm LEAVES LIV Golf! LIVE Reaction</title>
-    <link>https://www.youtube.com/watch?v=-kOkRDO6iYk</link>
-    <guid isPermaLink="true">https://www.youtube.com/watch?v=-kOkRDO6iYk</guid>
-    <pubDate>Sun, 20 Dec 2026 21:46:40 +0000</pubDate>
+    <title>A little golf &amp; recording at the new DOG studio. All fueled by @chipotle.</title>
+    <link>https://www.youtube.com/shorts/z8PkMug32oE</link>
+    <guid isPermaLink="true">https://www.youtube.com/shorts/z8PkMug32oE</guid>
+    <pubDate>Mon, 21 Dec 2026 21:31:43 +0000</pubDate>
     <dc:creator>Dan on Golf</dc:creator>
-    <description>&lt;p&gt;Dan Rapaport reacts to the news of Jon Rahm leaving LIV Golf—what does this mean for his future? The future of the PGA Tour? The future of LIV Golf?&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=-kOkRDO6iYk"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
-    <media:thumbnail url="https://img.youtube.com/vi/-kOkRDO6iYk/hqdefault.jpg"/>
-    <media:content url="https://www.youtube.com/embed/-kOkRDO6iYk" type="text/html" medium="video"/>
-    <yt:videoId>-kOkRDO6iYk</yt:videoId>
+    <description>&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/z8PkMug32oE"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
+    <media:thumbnail url="https://img.youtube.com/vi/z8PkMug32oE/hqdefault.jpg"/>
+    <media:content url="https://www.youtube.com/embed/z8PkMug32oE" type="text/html" medium="video"/>
+    <yt:videoId>z8PkMug32oE</yt:videoId>
     <yt:channelId>UCQvs9V1djea1wFurLJPlqMg</yt:channelId>
     <category>Dan On Golf Show</category>
+    <category>video</category>
+  </item>
+  <item>
+    <title>POV: you open the best gift at White Elephant and someone steals it 😂</title>
+    <link>https://www.youtube.com/shorts/ShlJhDQZaNk</link>
+    <guid isPermaLink="true">https://www.youtube.com/shorts/ShlJhDQZaNk</guid>
+    <pubDate>Mon, 21 Dec 2026 20:35:09 +0000</pubDate>
+    <dc:creator>Skratch</dc:creator>
+    <description>&lt;p&gt;Follow us on socials!
+Instagram: https://www.instagram.com/skratch
+TikTok: https://www.tiktok.com/@skratch
+X: https://www.twitter.com/Skratch
+Facebook: https://www.facebook.com/skratch&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/ShlJhDQZaNk"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
+    <media:thumbnail url="https://img.youtube.com/vi/ShlJhDQZaNk/hqdefault.jpg"/>
+    <media:content url="https://www.youtube.com/embed/ShlJhDQZaNk" type="text/html" medium="video"/>
+    <yt:videoId>ShlJhDQZaNk</yt:videoId>
+    <yt:channelId>UCwtGQ3sgidNlQGbIUBPP3xw</yt:channelId>
+    <category>Skratch</category>
     <category>video</category>
   </item>
   <item>
@@ -491,20 +509,6 @@ Facebook: https://www.facebook.com/skratch&lt;/p&gt;&lt;p&gt;&lt;a href="https:/
     <media:thumbnail url="https://img.youtube.com/vi/XV-y6UD-jgA/hqdefault.jpg"/>
     <media:content url="https://www.youtube.com/embed/XV-y6UD-jgA" type="text/html" medium="video"/>
     <yt:videoId>XV-y6UD-jgA</yt:videoId>
-    <yt:channelId>UCwtGQ3sgidNlQGbIUBPP3xw</yt:channelId>
-    <category>Skratch</category>
-    <category>video</category>
-  </item>
-  <item>
-    <title>A golf trip to @pinehurstresort is unmatched. 👌</title>
-    <link>https://www.youtube.com/shorts/vlkcqH7U8vA</link>
-    <guid isPermaLink="true">https://www.youtube.com/shorts/vlkcqH7U8vA</guid>
-    <pubDate>Sat, 05 Dec 2026 17:18:30 +0000</pubDate>
-    <dc:creator>Skratch</dc:creator>
-    <description>&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/vlkcqH7U8vA"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
-    <media:thumbnail url="https://img.youtube.com/vi/vlkcqH7U8vA/hqdefault.jpg"/>
-    <media:content url="https://www.youtube.com/embed/vlkcqH7U8vA" type="text/html" medium="video"/>
-    <yt:videoId>vlkcqH7U8vA</yt:videoId>
     <yt:channelId>UCwtGQ3sgidNlQGbIUBPP3xw</yt:channelId>
     <category>Skratch</category>
     <category>video</category>
