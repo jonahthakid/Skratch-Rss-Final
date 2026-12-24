@@ -9,8 +9,26 @@
   <link>https://skratch.golf</link>
   <description>Combined video feed from Skratch Golf YouTube channels</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 24 Dec 2026 14:40:32 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 20:25:28 +0000</lastBuildDate>
   <generator>Skratch YouTube RSS Aggregator</generator>
+  <item>
+    <title>That playset isn&#x27;t going to build itself 🎄</title>
+    <link>https://www.youtube.com/shorts/-FNQ2V__OL8</link>
+    <guid isPermaLink="true">https://www.youtube.com/shorts/-FNQ2V__OL8</guid>
+    <pubDate>Thu, 24 Dec 2026 17:00:32 +0000</pubDate>
+    <dc:creator>Skratch</dc:creator>
+    <description>&lt;p&gt;Follow us on socials!
+Instagram: https://www.instagram.com/skratch
+TikTok: https://www.tiktok.com/@skratch
+X: https://www.twitter.com/Skratch
+Facebook: https://www.facebook.com/skratch&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/-FNQ2V__OL8"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
+    <media:thumbnail url="https://img.youtube.com/vi/-FNQ2V__OL8/hqdefault.jpg"/>
+    <media:content url="https://www.youtube.com/embed/-FNQ2V__OL8" type="text/html" medium="video"/>
+    <yt:videoId>-FNQ2V__OL8</yt:videoId>
+    <yt:channelId>UCwtGQ3sgidNlQGbIUBPP3xw</yt:channelId>
+    <category>Skratch</category>
+    <category>video</category>
+  </item>
   <item>
     <title>A moment this season we won&#x27;t forget 🥹</title>
     <link>https://www.youtube.com/shorts/devc5jKGprc</link>
@@ -465,24 +483,6 @@ Facebook: https://www.facebook.com/skratch&lt;/p&gt;&lt;p&gt;&lt;a href="https:/
     <yt:videoId>lAOfUwth7LM</yt:videoId>
     <yt:channelId>UCQvs9V1djea1wFurLJPlqMg</yt:channelId>
     <category>Dan On Golf Show</category>
-    <category>video</category>
-  </item>
-  <item>
-    <title>John Daly vs. Niagara Falls. 2005.</title>
-    <link>https://www.youtube.com/shorts/ZCd3stX0KN0</link>
-    <guid isPermaLink="true">https://www.youtube.com/shorts/ZCd3stX0KN0</guid>
-    <pubDate>Fri, 11 Dec 2026 18:06:56 +0000</pubDate>
-    <dc:creator>Skratch</dc:creator>
-    <description>&lt;p&gt;Follow us on socials!
-Instagram: https://www.instagram.com/skratch
-TikTok: https://www.tiktok.com/@skratch
-X: https://www.twitter.com/Skratch
-Facebook: https://www.facebook.com/skratch&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/ZCd3stX0KN0"&gt;Watch on YouTube&lt;/a&gt;&lt;/p&gt;</description>
-    <media:thumbnail url="https://img.youtube.com/vi/ZCd3stX0KN0/hqdefault.jpg"/>
-    <media:content url="https://www.youtube.com/embed/ZCd3stX0KN0" type="text/html" medium="video"/>
-    <yt:videoId>ZCd3stX0KN0</yt:videoId>
-    <yt:channelId>UCwtGQ3sgidNlQGbIUBPP3xw</yt:channelId>
-    <category>Skratch</category>
     <category>video</category>
   </item>
   <item>
